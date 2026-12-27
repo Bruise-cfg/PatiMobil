@@ -1,0 +1,22 @@
+PATİMOBİL — Kaynak kodu ve çevrimdışı sunum
+
+SUNUMDA EN KOLAY YÖNTEM (Python 3.8+ gerekiyor)
+1. ZIP'i tamamen çıkartın (arşiv içinden doğrudan çalıştırmayın).
+2. Sunum klasöründeki BASLAT.bat dosyasına çift tıklayın.
+3. Tarayıcıda http://127.0.0.1:8765/ açılır. Açılmazsa adresi elle yazın.
+4. Sunum boyunca açılan terminal penceresini kapatmayın.
+Mac/Linux: Sunum klasöründe python3 sunucu.py komutunu çalıştırın.
+
+Bu kopya yayındaki PatiMobil ile aynı HTML, CSS ve JavaScript arayüzünü
+kullanır. Çevrimdışı backend ayrı bir yerel SQLite veritabanı oluşturur.
+Gerçek hizmet talepleri yerine prototip kayıtlarını gösterir.
+Her yeni kayıt Sunum/patimobil.sqlite3 dosyasında saklanır.
+Bulut veritabanı ile eşitlenmez. YZ rota puanları simülasyondur.
+
+CANLI SİTE
+https://patimobil-saglik-agi.rustyslug2.chatgpt.site
+
+ORİJİNAL WEB PROJESİ
+Kök klasörde yayındaki projenin Git kaynak kodu ve D1 şema göçü vardır.
+Node.js 22.13+ gereklidir. README.md kurulum/yürütme bilgilerini içerir.
+İlk kurulum için internet gerekir. Bu bölüm geliştirme içindir.
